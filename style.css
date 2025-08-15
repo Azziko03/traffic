@@ -1,0 +1,51 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 750px;
+    height: 600px;
+    background-color: rgb(254, 239, 220);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.traffic{
+    width: 280px;
+    height: 500px;
+    border: 5px solid gray;
+    box-shadow: 0 4px 10px black;
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(56, 54, 54);
+    border-radius: 20px;
+}
+.light{
+    width: 150px;
+    height: 150px;
+    border: 5px inset black;
+    border-radius: 50%;
+}
+.red{
+    background-color: red;
+
+}
+.yellow1{
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.green{
+    background-color: green;
+}
+.number1{
+    font-size: 40px;
+    font-weight: 600;
+
+}
